@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Webify Studio | Premium Agency</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:radial-gradient(circle at top,#0b1220,#050816);
+color:white;
+scroll-behavior:smooth;
+}
+
+/* NAV */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+nav h2{color:#60a5fa;}
+
+nav a{
+color:#cbd5e1;
+margin:0 10px;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{color:#60a5fa;}
+
+/* HERO */
+.hero{
+text-align:center;
+padding:90px 20px;
+}
+
+.hero h1{
+font-size:55px;
+background:linear-gradient(90deg,#60a5fa,#a78bfa,#22d3ee);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero p{color:#cbd5e1;}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:linear-gradient(90deg,#2563eb,#7c3aed);
+color:white;
+border-radius:12px;
+text-decoration:none;
+transition:0.3s;
+}
+
+.btn:hover{transform:scale(1.05);}
+
+/* SECTIONS */
+section{
+padding:70px 20px;
+text-align:center;
+}
+
+/* GRID */
+.grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+/* CARD + GLOW EFFECT */
+.card{
+width:300px;
+background:#111827;
+border-radius:15px;
+overflow:hidden;
+cursor:pointer;
+transition:0.4s;
+box-shadow:0 0 20px rgba(0,0,0,0.4);
+position:relative;
+}
+
+/* 🔥 GLOW ON HOVER */
+.card:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:0 0 25px rgba(96,165,250,0.6),
+0 0 50px rgba(124,58,237,0.4);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+transition:0.4s;
+}
+
+/* IMAGE GLOW */
+.card img:hover{
+filter:brightness(1.2);
+box-shadow:0 0 25px rgba(34,211,238,0.6);
+transform:scale(1.05);
+}
+
+.card p{
+padding:12px;
+color:#cbd5e1;
+}
+
+/* PRICING */
+.price-card{
+width:280px;
+background:#0f172a;
+border-radius:15px;
+padding:20px;
+box-shadow:0 0 15px rgba(0,0,0,0.5);
+transition:0.3s;
+}
+
+.price-card:hover{
+transform:scale(1.05);
+box-shadow:0 0 30px rgba(96,165,250,0.5);
+}
+
+.price{
+font-size:30px;
+color:#60a5fa;
+margin:10px 0;
+}
+
+/* MODAL */
+.modal{
+display:none;
+position:fixed;
+top:0;left:0;
+width:100%;height:100%;
+background:rgba(0,0,0,0.8);
+backdrop-filter:blur(8px);
+justify-content:center;
+align-items:center;
+z-index:999;
+}
+
+.modal-content{
+background:#111827;
+padding:20px;
+border-radius:15px;
+width:80%;
+max-width:600px;
+text-align:center;
+}
+
+.modal img{
+width:100%;
+border-radius:10px;
+}
+
+.close{
+position:absolute;
+top:20px;
+right:30px;
+font-size:30px;
+cursor:pointer;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<h2>Webify Studio</h2>
+<div>
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#work">Work</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<h1>We Build Websites That Convert</h1>
+<p>Modern • Fast • Client Winning Designs</p>
+<a class="btn" href="https://wa.me/917505969693">Get Free Demo</a>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+<p>Business Website</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1559028012-481c04fa702d">
+<p>UI/UX Design</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c">
+<p>Landing Pages</p>
+</div>
+
+</div>
+</section>
+
+<!-- 💰 PRICING SECTION -->
+<section id="pricing">
+<h2>Pricing Plans</h2>
+
+<div class="grid">
+
+<div class="price-card">
+<h3>Starter</h3>
+<div class="price">₹999</div>
+<p>✔ Basic Landing Page</p>
+<p>✔ Mobile Friendly</p>
+<p>✔ 1 Revision</p>
+</div>
+
+<div class="price-card">
+<h3>Business</h3>
+<div class="price">₹2499</div>
+<p>✔ Multi Page Website</p>
+<p>✔ Modern UI Design</p>
+<p>✔ WhatsApp Integration</p>
+<p>✔ 3 Revisions</p>
+</div>
+
+<div class="price-card">
+<h3>Premium</h3>
+<div class="price">₹4999</div>
+<p>✔ Full Agency Website</p>
+<p>✔ Animations + SEO</p>
+<p>✔ Custom UI/UX</p>
+<p>✔ Lifetime Support</p>
+</div>
+
+</div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+<h2>Our Work (Click to Preview)</h2>
+
+<div class="grid">
+
+<div class="card" onclick="openModal('Dashboard Project','https://images.unsplash.com/photo-1551288049-bebda4e38f71','Modern analytics dashboard UI.')">
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71">
+<p>Dashboard Project</p>
+</div>
+
+<div class="card" onclick="openModal('E-Commerce Website','https://images.unsplash.com/photo-1557825835-70d97c4aa567','Online shopping UI system.')">
+<img src="https://images.unsplash.com/photo-1557825835-70d97c4aa567">
+<p>E-Commerce Website</p>
+</div>
+
+<div class="card" onclick="openModal('Corporate UI','https://images.unsplash.com/photo-1522202176988-66273c2fd55f','Corporate dashboard design.')">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+<p>Corporate UI</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Us</h2>
+
+<p>Email: worksatvik17@gmail.com</p>
+<p>WhatsApp: 7505969693</p>
+
+<a class="btn" href="https://wa.me/917505969693">Chat Now</a>
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+<span class="close" onclick="closeModal()">×</span>
+<div class="modal-content">
+<h2 id="title"></h2>
+<img id="img">
+<p id="desc"></p>
+</div>
+</div>
+
+<script>
+function openModal(title,img,desc){
+document.getElementById("modal").style.display="flex";
+document.getElementById("title").innerText=title;
+document.getElementById("img").src=img;
+document.getElementById("desc").innerText=desc;
+}
+
+function closeModal(){
+document.getElementById("modal").style.display="none";
+}
+</script>
+
+</body>
+</html>
